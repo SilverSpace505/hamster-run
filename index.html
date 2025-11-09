@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hamster Game!</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <audio id="bg" src="/music.mp3" loop></audio>
+    <div id="game">
+      <h2 id="status">Biscuits: 0</h2>
+      
+      <div id="center">
+         <p id="currentLevel">Level 1</p>
+         <div style="width: 20px"></div>
+         <div id="progress"></div>
+         <div style="width: 20px"></div>
+         <p id="nextLevel">Level 2</p>
+      </div>
+    </div>
+    <div id="died">
+      <div id="buttons">
+        <p id="lostBiscuits">You lost 0 biscuits</p>
+        <button id="retryBtn"><span>Retry</span></button>
+        <button id="menuBtn"><span>Menu</span></button>
+      </div>
+    </div>
+    <div id="menu">
+      <h1 id="title">Hamster Run</h1>
+      <div id="buttons">
+        <button id="playBtn"><span>Play!</span></button>
+        <p id="totalBiscuits">Biscuits: 0</p>
+      </div>
+    </div>
+    <div id="continue">
+      <h1 id="continue-title"></h1>
+      <div style="height: 150px"></div>
+      <div id="buttons">
+        <button id="continueBtn"><span>Continue</span></button>
+        <p>Or</p>
+        <button id="storeBtn"><span>Store Biscuits</span></button>
+      </div>
+    </div>
+   
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
